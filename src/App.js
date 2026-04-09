@@ -1,23 +1,17 @@
-import logo from './logo.svg';
-import './App.css';
+import Tag from "./components/Tag";
+import Random from "./components/Random"
+// import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="bg-gray-400 relative w-full items-center h-screefull flex flex-col">
+      <h1 className='font-semibold bg-white text-2xl w-11/12 mx-10 rounded-lg flex text-center justify-center my-3 '>Random GIFs</h1>
+
+      <div className="flex flex-col gap-6 items-center">
+        <Random/>
+        <Tag/>
+      </div>
+
     </div>
   );
 }
